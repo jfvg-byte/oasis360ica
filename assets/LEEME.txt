@@ -1,0 +1,11 @@
+Archivos que usa la página:
+
+- logo.png / logo-full.png / favicon.png -> recortes del "Logotipo dorado OASIS360.png"
+- hero.mp4 -> video dentro del celular al inicio (versión liviana del video principal, sin sonido)
+- videos/evento-01.mp4 ... evento-15.mp4 -> carrusel "Videos de nuestros eventos"
+  (evento-01 = video principal, sale destacado). Cada uno tiene su imagen de portada evento-XX.jpg.
+
+Para agregar un video nuevo al carrusel:
+1. Conviértelo a MP4 liviano (pídeselo a Claude: los originales de iPhone suelen no verse en Chrome).
+2. Guárdalo como videos/evento-16.mp4 con su portada videos/evento-16.jpg.
+3. En index.html, agrega "evento-16" a la lista VIDEOS.
