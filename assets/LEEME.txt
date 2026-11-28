@@ -1,7 +1,7 @@
 Archivos que usa la página:
 
 - logo.png / logo-full.png / favicon.png -> recortes del "Logotipo dorado OASIS360.png"
-- hero.mp4 -> video dentro del celular al inicio (versión liviana del video principal, sin sonido)
+- El video del inicio (dentro del celular) usa el mismo archivo que el video principal: videos/evento-01.mp4
 - videos/evento-01.mp4 ... evento-15.mp4 -> carrusel "Videos de nuestros eventos"
   (evento-01 = video principal, sale destacado). Cada uno tiene su imagen de portada evento-XX.jpg.
 
